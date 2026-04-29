@@ -1,4 +1,4 @@
-HTML 
+>>>>>>HTML 
 
 
 
@@ -7,7 +7,11 @@ of web structure before moving on to styling and logic.
 
 
 
----- Topics:
+>---- Topics:
+
+
+
+
 *[x]1. Basic structure
 * []2. Text & Content 
 * []3. Links
